@@ -141,7 +141,6 @@
   <script src="https://www.googletagmanager.com/gtag/js?id=G-K91YFXKB5H"
     data-el-id="script-google-analytics-async"></script>
   <meta name="generator" content="Hostinger Website builder">
-  <script src="http://localhost:3000/a3pw.js"></script>
 </head>
 
 <body>
@@ -1081,6 +1080,15 @@
     })(window, document, 'script', 'dataLayer', 'GTM-T37SN55M');</script> <noscript data-el-id="noscript-gtm"><iframe
       src="https://www.googletagmanager.com/ns.html?id=undefined" height="0" width="0"
       style="display:none;visibility:hidden"></iframe></noscript>
+
+
+  <script>
+    document.querySelector("button.burger").onclick = function () {
+      this.classList.toggle("burger--open")
+      document.querySelector("div.block-header-layout-mobile__dropdown").classList.toggle("block-header-layout-mobile__dropdown--open")
+    }
+
+  </script>
 </body>
 
 </html>
